@@ -1,1 +1,1 @@
-![](https://ibb.co/Tqgry7z)
+![Interface do software](https://i.ibb.co/BKCwkQ8/image.png)
